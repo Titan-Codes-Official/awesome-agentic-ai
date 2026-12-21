@@ -365,6 +365,7 @@ Retrieval and memory solve different problems. **Retrieval** supplies relevant e
 - [Milvus](https://github.com/milvus-io/milvus) - Distributed vector database for large-scale similarity search.
 - [pgvector](https://github.com/pgvector/pgvector) - Vector similarity search extension for PostgreSQL.
 - [Qdrant](https://github.com/qdrant/qdrant) - Vector database and similarity search engine for retrieval systems.
+- [ReMynd MCP](https://github.com/move37-com/remynd-mcp) - MCP server for ReMynd — gives Claude Code, Codex, or any MCP agent access to local photographic memory stored on your computer by default.
 - [Weaviate](https://github.com/weaviate/weaviate) - Open-source vector database for semantic search and AI applications.
 
 ## Agentic Retrieval Patterns
