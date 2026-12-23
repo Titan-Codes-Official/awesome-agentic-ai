@@ -324,6 +324,7 @@ Before adopting a framework, evaluate:
 - [MCP Inspector](https://github.com/modelcontextprotocol/inspector) - Developer tool for testing and inspecting MCP servers.
 - [MCP Reference Servers](https://github.com/modelcontextprotocol/servers) - Reference implementations and examples for MCP integrations.
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) - Official GitHub MCP server for connecting agents to repositories, issues, pull requests, and GitHub workflows.
+- [Health Vietnam Remote MCP](https://github.com/healthvietnam/healthvietnam.com) - Zero-auth read-only Remote Streamable HTTP MCP server providing clinical calculators, health quiz methodologies, and a multilingual medical directory for educational reference.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - MCP server that exposes browser automation capabilities through Playwright.
 
 # Tool Use and MCP
