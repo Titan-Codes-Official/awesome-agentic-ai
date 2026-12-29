@@ -416,6 +416,7 @@ Useful dimensions include:
 
 - [Arize Phoenix](https://github.com/Arize-ai/phoenix) - Open-source platform for tracing, datasets, experiments, evaluation, and debugging AI applications.
 - [DeepEval](https://github.com/confident-ai/deepeval) - Open-source evaluation framework for LLM applications and agents with task, hallucination, relevance, safety, and custom metrics.
+- [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) - Compare recorded steps across n8n runs and keep the tool outcome separate from the model observation.
 - [Pydantic Evals](https://ai.pydantic.dev/evals/) - Evaluation tooling integrated with the Pydantic AI ecosystem.
 - [promptfoo](https://github.com/promptfoo/promptfoo) - Testing and red-teaming framework for prompts, models, RAG systems, and AI agents.
 - [Ragas](https://github.com/explodinggradients/ragas) - Evaluation framework for retrieval-augmented generation and AI application quality.
